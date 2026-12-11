@@ -49,3 +49,12 @@ Open installed media apps and streaming services from the same dashboard.
 Jump to File Explorer, common folders, and OneDrive.
 
 ![Desktop Mode Files & Cloud dashboard](https://github.com/user-attachments/assets/a284ed2e-4884-4023-9ed3-55916bc512c2)
+
+## Kinect and Wii controls
+
+Nexus EMU for Windows supports Kinect and Wii Remote input for launcher navigation.
+
+- **Kinect** lets you use motion gestures to navigate hands-free.
+- **Wii Remote** lets you move through menus and select items with a handheld controller.
+
+Browse game systems and choose what to launch in Nexus Mode, or navigate app tiles and shortcuts in Desktop Mode. The **Kinect** and **Wii** indicators show whether each input mode is on or off. In-game controls depend on the game and emulator.
