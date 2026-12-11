@@ -2,7 +2,7 @@
 
 Official GitHub home for Nexus EMU, Nexus EMU Duo, and NexusSync. The apps are distributed as closed-source builds.
 
-## Releases
+## Downloads
 
 | App | Platform | Version |
 | --- | --- | --- |
@@ -11,12 +11,28 @@ Official GitHub home for Nexus EMU, Nexus EMU Duo, and NexusSync. The apps are d
 | Nexus EMU | Windows | 1.15.19 |
 | NexusSync | Tizen (aarch64 and x86_64) | 1.3.0 |
 
-[View GitHub Releases](https://github.com/RyoNexus/NexusEMU/releases)
+[Download the installers](https://github.com/RyoNexus/NexusEMU/releases/tag/initial-downloads)
 
 ## YouTube
 
 [RyoNexusTech on YouTube](https://youtube.com/@ryonexustech?si=xnAlz28C6nbjXfRA)
 
-## Windows screenshot
+## Windows showcase
 
-<img width="2560" height="1032" alt="Nexus-EMU-Windows" src="https://github.com/user-attachments/assets/e1b9623b-7279-4b85-9b8d-c2ae8865b25c" />
+### Nexus Mode
+
+Browse systems with a controller and access play, setup, and update controls.
+
+![Nexus Mode system carousel](https://github.com/user-attachments/assets/5656d15f-c050-47a0-aa42-fba9cd2944a7)
+
+### Desktop Mode · Media & Entertainment
+
+Open installed media apps and streaming services from the same dashboard.
+
+![Desktop Mode Media & Entertainment dashboard](https://github.com/user-attachments/assets/a15f84ab-13df-49e8-b4e0-670427ad82b0)
+
+### Desktop Mode · Files & Cloud
+
+Jump to File Explorer, common folders, and OneDrive.
+
+![Desktop Mode Files & Cloud dashboard](https://github.com/user-attachments/assets/a284ed2e-4884-4023-9ed3-55916bc512c2)
