@@ -2,6 +2,13 @@
 
 Official GitHub home for Nexus EMU, Nexus EMU Duo, and NexusSync. The apps are distributed as closed-source builds.
 
+## About the apps
+
+- **Nexus EMU for Android** is an emulation frontend for browsing and launching games across multiple systems. Filter your library by system, revisit recent games, save favorites, and adjust the tile layout.
+- **Nexus EMU Duo for Android** is the Duo edition of the Nexus EMU frontend, available as a separate Android APK.
+- **Nexus EMU for Windows** offers a controller-friendly system carousel in Nexus Mode and shortcuts to apps, media, and files in Desktop Mode. It also tracks achievements locally.
+- **NexusSync for Tizen** is the synchronization companion for the Nexus suite. Choose the ARM64 (`aarch64`) or 64-bit Intel/AMD (`x86_64`) package that matches your device.
+
 ## Downloads
 
 | App | Platform | Version |
