@@ -19,6 +19,18 @@ Official GitHub home for Nexus EMU, Nexus EMU Duo, and NexusSync. The apps are d
 
 ## Windows showcase
 
+### Nexus Mode
+
+Browse systems with a controller and access play, setup, and update controls.
+
+![Nexus EMU system carousel and launch controls](https://github.com/user-attachments/assets/8715ea49-15ec-4e51-9330-94f00b0f1d70)
+
+### Achievements
+
+The Achievements screen organizes progress by game and system and stores it locally.
+
+![Nexus EMU Achievements header and navigation tabs](https://github.com/user-attachments/assets/dc505ddf-0973-46a2-9bd0-7f27a92a6a9e)
+
 ### Desktop Mode · Media & Entertainment
 
 Open installed media apps and streaming services from the same dashboard.
