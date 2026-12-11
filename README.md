@@ -19,12 +19,6 @@ Official GitHub home for Nexus EMU, Nexus EMU Duo, and NexusSync. The apps are d
 
 ## Windows showcase
 
-### Nexus Mode
-
-Browse systems with a controller and access play, setup, and update controls.
-
-![Nexus Mode system carousel](https://github.com/user-attachments/assets/5656d15f-c050-47a0-aa42-fba9cd2944a7)
-
 ### Desktop Mode · Media & Entertainment
 
 Open installed media apps and streaming services from the same dashboard.
